@@ -7,6 +7,8 @@ Homebrew casks for native macOS apps maintained by [@abelfubu](https://github.co
 ```sh
 brew tap abelfubu/tap
 brew trust abelfubu/tap
+brew install --cask azterm
+# or
 brew install --cask gh-inbox
 # or
 brew install --cask jira-sprint
@@ -15,6 +17,7 @@ brew install --cask jira-sprint
 You can also install without adding the tap permanently:
 
 ```sh
+brew install --cask abelfubu/tap/azterm
 brew install --cask abelfubu/tap/gh-inbox
 brew install --cask abelfubu/tap/jira-sprint
 ```
@@ -23,10 +26,11 @@ brew install --cask abelfubu/tap/jira-sprint
 
 | Cask | Application | Dependencies |
 | --- | --- | --- |
+| `azterm` | Keyboard-first Azure resource explorer | `azure-cli` |
 | `gh-inbox` | Keyboard-driven native GitHub pull-request inbox | `gh` |
 | `jira-sprint` | Keyboard-driven native Jira current-sprint list | `acli` |
 
-Both apps require macOS 14 or newer and include Apple Silicon and Intel binaries. Releases are ad-hoc signed, not notarized; macOS may require **right-click → Open** on first launch.
+`gh-inbox` and `jira-sprint` require macOS 14 or newer. All apps include Apple Silicon and Intel binaries. Releases are ad-hoc signed, not notarized; macOS may require **right-click → Open** on first launch.
 
 ## Update a cask
 
@@ -35,6 +39,7 @@ Tagged app releases automatically send an `update-cask` repository dispatch. The
 To update manually after publishing a GitHub release:
 
 ```sh
+./scripts/update-cask.sh azterm 0.1.0
 ./scripts/update-cask.sh gh-inbox 0.1.0
 ./scripts/update-cask.sh jira-sprint 0.1.0
 ```

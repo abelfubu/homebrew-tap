@@ -5,9 +5,10 @@ ROOT=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
 CASK=${1:-}
 VERSION=${2:-}
 case "$CASK" in
+  azterm) REPO=azterm; ASSET=Azterm ;;
   gh-inbox) REPO=gh-inbox; ASSET=GitHub-Inbox ;;
   jira-sprint) REPO=jira-sprint; ASSET=Jira-Sprint ;;
-  *) echo "Usage: $0 {gh-inbox|jira-sprint} VERSION" >&2; exit 1 ;;
+  *) echo "Usage: $0 {azterm|gh-inbox|jira-sprint} VERSION" >&2; exit 1 ;;
 esac
 if ! printf '%s\n' "$VERSION" | grep -Eq '^[0-9]+\.[0-9]+\.[0-9]+$'; then
   echo "Expected a semantic version such as 0.1.0" >&2

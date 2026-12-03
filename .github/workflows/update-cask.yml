@@ -9,7 +9,7 @@ on:
         description: Cask to update
         required: true
         type: choice
-        options: [gh-inbox, jira-sprint]
+        options: [azterm, gh-inbox, jira-sprint]
       version:
         description: Semantic version without the leading v
         required: true

@@ -19,12 +19,14 @@ jobs:
           mkdir -p "$(dirname "$TAP")"
           ln -s "$GITHUB_WORKSPACE" "$TAP"
           brew trust abelfubu/tap
+      - run: ruby -c Casks/azterm.rb
       - run: ruby -c Casks/gh-inbox.rb
       - run: ruby -c Casks/jira-sprint.rb
       - name: Audit casks
         env:
           HOMEBREW_GITHUB_API_TOKEN: ${{ github.token }}
         run: |
+          brew audit --cask --online --strict abelfubu/tap/azterm
           brew audit --cask --online --strict abelfubu/tap/gh-inbox
           brew audit --cask --online --strict abelfubu/tap/jira-sprint
-      - run: brew style Casks/gh-inbox.rb Casks/jira-sprint.rb
+      - run: brew style Casks/azterm.rb Casks/gh-inbox.rb Casks/jira-sprint.rb
