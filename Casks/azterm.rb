@@ -1,6 +1,6 @@
 cask "azterm" do
-  version "0.1.0"
-  sha256 "45272cb4599c39f11bd399710ed6b02e4c5421bb10966027bc57af0df6ed2232"
+  version "0.1.1"
+  sha256 "427434f06e92f67d91ef51a8d6902924b9ba9d4b95ba3efb982a5548e8c5c7df"
 
   url "https://github.com/abelfubu/azterm/releases/download/v#{version}/Azterm-#{version}.zip"
   name "azterm"
