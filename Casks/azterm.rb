@@ -12,7 +12,7 @@ cask "azterm" do
     strategy :github_latest
   end
 
-  depends_on formula: "azure-cli"
+  depends_on cask: "azure-cli"
   depends_on :macos
 
   app "azterm.app"
