@@ -17,5 +17,11 @@ cask "azterm" do
 
   app "azterm.app"
 
+  # The release build is ad-hoc signed and not notarized. Remove the
+  # quarantine flag so Gatekeeper does not block the first launch.
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/azterm.app"]
+  end
+
   zap trash: "~/Library/Application Support/com.abelfubu.az-moscle"
 end
