@@ -7,8 +7,6 @@ cask "quak-db" do
   desc "Keyboard-first PostgreSQL client"
   homepage "https://github.com/abelfubu/quak"
 
-  license "MIT"
-
   depends_on arch: :arm64
   depends_on macos: :monterey
 

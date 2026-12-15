@@ -7,8 +7,6 @@ cask "quak-review" do
   desc "Keyboard-first GitHub and agent review"
   homepage "https://github.com/abelfubu/quak"
 
-  license "MIT"
-
   depends_on arch: :arm64
   depends_on macos: :monterey
 
