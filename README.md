@@ -45,3 +45,7 @@ To update manually after publishing a GitHub release:
 ```
 
 You can also run **Update cask** through GitHub's manual workflow dispatch with a cask name and semantic version.
+
+## Quak
+
+Unsigned macOS beta applications. Install with `brew install --cask abelfubu/tap/quak-review`. Also available: `quak-db` and `quak-gh`. Install the launcher with `brew install abelfubu/tap/quak`. The apps are not notarized; macOS can show a Gatekeeper warning. `quak gh` and `quak review` require `gh` and `gh auth login`.
