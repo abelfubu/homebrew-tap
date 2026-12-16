@@ -3,7 +3,7 @@ class Quak < Formula
   homepage "https://github.com/abelfubu/quak"
   url "https://github.com/abelfubu/quak/releases/download/v0.1.0-beta.5/quak-cli.tar.gz"
   version "0.1.0-beta.5"
-  sha256 "763c82d544ee3f9a194b48cc39099000b0fa76eccf0cabe7b41babb42f918a80"
+  sha256 "72442aaac6188d707d06c5a4e12158dcf14b4763daa4f8de06f84b5f05b0e908"
   license "MIT"
 
   depends_on :macos
