@@ -1,6 +1,6 @@
 cask "quak-gh" do
-  version "0.1.0-beta.3"
-  sha256 "754d8cb85ea99d9083734ee5c8beaceb9786896832d71d7b3a80cd27d151895f"
+  version "0.1.0-beta.4"
+  sha256 "33e59aec875573499deaac8354c01f3e9c54b7926b816d0819f8b70f76136188"
 
   url "https://github.com/abelfubu/quak/releases/download/v#{version}/quak-gh_#{version}_aarch64.dmg"
   name "Quak GH"
@@ -11,4 +11,8 @@ cask "quak-gh" do
   depends_on macos: :monterey
 
   app "Quak GH.app"
+
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Quak GH.app"], must_succeed: false
+  end
 end
