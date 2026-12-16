@@ -1,6 +1,6 @@
 cask "quak-db" do
-  version "0.1.0-beta.2"
-  sha256 "ae04f4295ce003bd3154144b46fe8216685af7b34dc6768e3b3023b36c27c759"
+  version "0.1.0-beta.3"
+  sha256 "304e097870c605ce3f916a23d708413bd1c1542f0926b297c1a0eeb46b98c88b"
 
   url "https://github.com/abelfubu/quak/releases/download/v#{version}/quak-db_#{version}_aarch64.dmg"
   name "Quak DB"
