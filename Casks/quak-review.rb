@@ -1,14 +1,14 @@
 cask "quak-review" do
-  version "0.1.0-beta.1"
-  sha256 "c0a66a7d0d1518a2f446e6d1cc98650d97a96b21ee4b2c3c44886b70df13d72d"
+  version "0.1.0-beta.2"
+  sha256 "a628992b3231835e9b41abe96914ba71a6b2c97fe6a25d0ec758221796890ca1"
 
   url "https://github.com/abelfubu/quak/releases/download/v#{version}/quak-review_#{version}_aarch64.dmg"
-  name "quak review"
+  name "Quak Review"
   desc "Keyboard-first GitHub and agent review"
   homepage "https://github.com/abelfubu/quak"
 
   depends_on arch: :arm64
   depends_on macos: :monterey
 
-  app "quak-review.app"
+  app "Quak Review.app"
 end
